@@ -1,0 +1,6 @@
+{
+  "name": "RedJelly Shield",
+  "description": "Multi-layer APK encryption, White-Box & ChaCha20 cascade protector, RASP sandbox, and direct Downloads exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

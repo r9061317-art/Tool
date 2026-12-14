@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">RedJelly</string>
+    <string name="hero_subtitle">5-Layer Cascade APK Shield &amp; Virtual Sandbox</string>
+    <string name="nav_encryptor">Encryptor</string>
+    <string name="nav_layers">5 Layers</string>
+    <string name="nav_sandbox">Sandbox</string>
+    <string name="nav_vault">Vault</string>
+    <string name="action_pick_apk">Select APK File</string>
+    <string name="action_self_apk">Load Host APK</string>
+    <string name="action_encrypt_save">Encrypt &amp; Save to Downloads</string>
+    <string name="action_stage_sandbox">Stage in Sandbox</string>
+</resources>

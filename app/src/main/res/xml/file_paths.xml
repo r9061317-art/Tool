@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="sandbox_vault" path="sandbox_vault/" />
+    <cache-path name="export_cache" path="exports/" />
+</paths>
