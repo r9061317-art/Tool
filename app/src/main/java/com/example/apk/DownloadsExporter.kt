@@ -82,12 +82,15 @@ object DownloadsExporter {
     }
 
     fun shareExportedFile(context: Context, record: ExportedFileRecord) {
-        val intent = Intent(Intent.ACTION_SEND).apply {
+        val shareIntent = Intent(Intent.ACTION_SEND).apply {
             type = record.mimeType
             putExtra(Intent.EXTRA_STREAM, record.contentUri)
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         }
-        context.startActivity(Intent.createChooser(intent, "Share ${record.fileName}"))
+        val chooser = Intent.createChooser(shareIntent, "Share ${record.fileName}").apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        }
+        context.startActivity(chooser)
     }
 
     fun openInSystemHandler(context: Context, record: ExportedFileRecord) {
